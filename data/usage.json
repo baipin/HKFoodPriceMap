@@ -1,11 +1,17 @@
 {
   "month": "2026-11",
-  "used": 18,
+  "used": 36,
   "limit": 5000,
   "reserve": 500,
   "runs": [
     {
       "startedAt": "2026-11-01T08:26:51.667Z",
+      "credits": 18,
+      "districts": 18,
+      "note": "pollinations"
+    },
+    {
+      "startedAt": "2026-11-15T08:38:31.502Z",
       "credits": 18,
       "districts": 18,
       "note": "pollinations"
